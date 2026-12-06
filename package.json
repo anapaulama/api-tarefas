@@ -1,0 +1,13 @@
+{
+  "name": "api-tarefas",
+  "version": "1.0.0",
+  "description": "API REST de tarefas (Desenvolvimento Web III)",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
